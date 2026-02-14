@@ -1,0 +1,519 @@
+* {box-sizing: border-box}
+
+body 
+{
+	font-family: Verdana, sans-serif;
+ margin:0;
+}
+.spacer-10{padding:10px;}
+.spacer-20{padding:20px;}
+.spacer-30{padding:30px;}
+.spacer-40{padding:40px;}
+
+.mid{
+	position:relative;
+}
+.brdbtm{
+	border-bottom:2px solid #d5d5d5;
+	padding-bottom:15px;
+}
+
+.res-btn{
+	border:none;
+	background:none;
+	font-size:18px;
+	color:#555;
+	font-family:roboto;
+	font-weight:500;
+	
+}
+.heading{
+	font-family:'Passion One', cursive;
+font-size:50px;
+}
+
+.mySlides {display: none;height:100vh;background-size:cover!important;}
+/* Slideshow container */
+.slideshow-container {
+  max-width: 100%;
+  position: relative;
+  margin: 0;
+}
+.row{margin:0!important}
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+.fade:not(.show) {
+    opacity: 1!important;
+}
+.ds-al .fa{
+	padding:5px;
+}
+.ds-al li{
+	display:inline-flex;
+	padding:20px;
+}
+.ds-al{padding:10px;}
+
+.contact-details{
+	padding:0 15px;
+}
+
+.contact-details ul{
+	display:flex;
+	color:#000000;
+}
+
+.contact-details li{
+	padding:10px 15px;
+	border-bottom: 1px solid #000;
+}
+
+input {
+    outline: none;
+    border: none;
+}
+input.input1 {
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid #d5d5d5;
+    padding: 0 30px;
+}
+textarea.input1 {
+    min-height: 150px;
+    border: 1px solid #d5d5d5;
+    border-radius: 5px;
+    padding: 12px 30px;
+}
+.contact1-form{padding:40px; background:#fff;}
+.map_main{
+padding:20px;
+}
+.contact1-form-btn{padding:10px 20px;border:none;border-radius:5px;color:#fff; background:#ff3939;}
+.wrap-input1 {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+    margin-bottom: 20px;
+}
+.input1 {
+    display: block;
+    width: 100%;
+    background: #ffffff;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #666666;
+}
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+.dark{
+background:#131722;
+padding:40px 0;
+color:#fff!important;
+}
+.contactfrm{
+	background:linear-gradient(#070025bf, #070025bf),url(./img/stream.jpeg);
+}
+.wth{color:#fff!important;}
+.dark .tab button:hover {
+	color:#fff;
+}
+
+.dark .tab button {
+	color:#fff;
+}
+.dark .subtitle{color:#fff!important;}
+.session{
+	 background:#000!important;
+	 padding:40px!important;
+	 color:#fff!important;
+ } 
+.session .headtitle{font-size:80px!important;}
+.session .subtitle{color:#fff!important;margin:0!important;}
+.headtitle{
+font-family:'Passion One', cursive;
+font-size:60px;}
+
+.wht{color:#fff!important;}
+
+.subtitle{
+	
+font-family: 'Roboto', sans-serif;
+font-size:20px;
+color:#464749;
+}
+
+.tab {
+  overflow: hidden;
+  margin:0 30px;
+}
+
+#tab1{
+	display:block;
+}
+
+/* Style the buttons inside the tab */
+.tab button {
+  background-color: inherit;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 10px 16px;
+  transition: 0.3s;
+  font-size: 17px;
+  font-weight:500;
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+	color:#131722;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+ background-color: #131722;
+ color:#fff;
+}
+
+/* Style the tab content */
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  border-top: none;
+}
+
+
+.center{
+	text-align:center;
+}
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding:10px 50px;
+  position: absolute;
+  bottom: 10%;
+  right:50%;
+  width: 50%;
+  text-align: left;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+.box01{
+	overflow:hidden;
+	color:#ffffff;
+}
+
+.box01 img{
+	width:50vh;
+}
+
+.contact_product{
+	width: 100%;
+	float: left;
+	padding: 80px 0 30px 0;
+}
+
+.menu{
+	width: 100%;
+	float: left;
+	margin-top: 15px;
+}
+.menu ul{margin: 0px; padding: 0px;list-style:none;}
+.menu ul li{margin: 0px; padding-bottom: 20px;}
+
+.menu ul li a{ color: #000;
+text-decoration:none;
+font-size:18px;font-weight:600;padding-bottom:20px;}
+.menu ul li a:hover{ color: #000; }
+.useful_text{ 
+	width: 100%; 
+	float: left; 
+	color: #fcfcfc; 
+	font-size: 24px; 
+	font-weight: bold; 
+	margin-top: 15px; }
+.menu.multi_column_menu li {
+    float: left;
+    width: 33.33%;
+}
+.social .fa{
+	padding:6px;
+	font-size:25px;
+	color:#000;
+}
+
+.subsrcibe_bt {
+    color: #fff;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: #2ba879;
+    padding: 15px;
+    border: 0px;
+}
+
+.margin-top-30 { padding-top: 25px;  width: 90%;}
+
+.icon_main{ width: 100%; float: left; text-align: center;}
+
+.menu_text {
+	width: 20%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.menu_text ul { 
+	margin: 0px; 
+	padding: 0px;
+}	
+
+.menu_text li { 
+	float: left;
+	padding-left: 6px; 
+	padding-right: 25px; 
+}
+
+.copyright_main{ 
+	width: 100%; 
+	float: left; 
+	background-color: #17ad74; 
+	height: auto;
+	padding-bottom: 5px;
+	padding-top: 5px; 
+}
+
+.copy_text{ 
+	width: 100%; 
+	float: left; 
+	text-align: center; 
+	color: #ffffff;   
+	margin-left: 0px; 
+	margin-right: 0px; 
+}
+
+.copy_text a:hover
+{
+	color: #000; 
+}
+
+.footer_menu{ 
+padding-right: 10px;
+}
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+.bannertxt
+{font-size:100px;
+font-family:'Passion One', cursive;
+margin:auto;}
+.stroke{
+-webkit-text-stroke: 1px white;
+    -webkit-text-fill-color: transparent;}
+.play-btn{
+	background: red;
+    border: 3px solid red;
+    border-radius: 0;
+    padding: 15px 30px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 24px;
+}
+.play-btnw{	
+	background: transparent;
+    border: 3px solid #fff;
+    border-radius: 0;
+    padding: 15px 30px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 24px;
+}
+    #owl-demo .item{
+      margin: 3px;
+    }
+    #owl-demo .item img{
+      display: block;
+      width: 100%;
+      height: 20vh;
+	  object-fit:cover;
+	  
+    }
+
+.plybtn{background: #131722;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 30px;
+    color: #fff;
+    font-weight: bold;
+font-size: 24px;}
+
+/* container dess */
+
+.category-thumb {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+}
+.category-thumb .category-image {
+    width: 100%;
+    display: block;
+    margin-bottom: 0;
+    position: relative;
+    background: #111111;
+}
+
+.category-thumb .category-image:after {
+    content: "";
+    width: 100%;
+    height: 70%;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 0;
+    -webkit-transition: all .35s ease-in-out;
+    -moz-transition: all .35s ease-in-out;
+    -ms-transition: all .35s ease-in-out;
+    -o-transition: all .35s ease-in-out;
+    transition: all .35s ease-in-out;
+    opacity: 1;
+    background: black;
+    background: -moz-linear-gradient(180deg, rgba(0, 0, 0, 0.0018382353) 0%, black 100%);
+    background: -webkit-linear-gradient(
+180deg
+, rgba(0, 0, 0, 0.0018382353) 0%, black 100%);
+    background: linear-gradient(
+180deg
+, rgba(0, 0, 0, 0.0018382353) 0%, black 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#000000",endColorstr="#000000",GradientType=1);
+}
+
+
+
+
+.cont{
+	padding:0 50px;
+}
+
+
+
+.category-thumb{overflow:hidden;}
+.category-thumb .category-image img {
+    width: 100%;
+    transition: all 0.35s ease-in-out 0s;
+}
+.category-thumb .category-content {
+	
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    padding: 15px 30px;
+    color: rgb(255, 255, 255);
+}
+.category-thumb .category-content .name {
+    width: 100%;
+    display: block;
+    font-size: 23px;
+}
+.category-thumb .category-content .ply-btn {
+    width: 60px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+.category-thumb .category-content .details {
+    display: inline-block;
+    line-height: 46px;
+}
+
+.category-thumb .category-content .ply-btn a {
+    height: 46px;
+    width: 46px;
+    line-height: 46px;
+    display: inline-block;
+    background: rgb(255, 255, 255);
+    border-radius: 50%;
+    text-align: center;
+    position: relative;
+    text-indent: -9999px;
+}
+.category-thumb .category-content .ply-btn a::after {
+    content: "";
+    transition: all 0.35s ease-in-out 0s;
+    position: absolute;
+    left: calc(50% - 4px);
+    top: calc(50% - 8px);
+    width: 0px;
+    height: 0px;
+    border-style: solid;
+    border-width: 8px 0px 8px 12px;
+    border-color: transparent transparent transparent rgb(17, 17, 17);
+}
+/* Fading animation */
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+
+
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+
